@@ -1,4 +1,4 @@
-<h1 align="center">Adrian Aguirre</h1>
+<h1 align="center">Adrian Ego-Aguirre</h1>
 
 <p align="center">
   <strong>Identity and Access Management (IAM) | Active Directory · PowerShell · RBAC</strong><br>
